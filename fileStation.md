@@ -1,26 +1,48 @@
-### fileStation.backgroundTask
+## fileStation.backgroundTask
 
-### fileStation.checkPermission
+?????
 
-### fileStation.compress
+## fileStation.checkPermission
 
-### fileStation.copyMove
+?????
 
-### fileStation.createFolder
+## fileStation.compress
 
-### fileStation.delete
+?????
 
-### fileStation.dirSize
+## fileStation.copyMove
 
-### fileStation.download
+?????
 
-### fileStation.extract
+## fileStation.createFolder
 
-### fileStation.favorite
+?????
 
-### fileStation.info
+## fileStation.delete
 
-### fileStation.list
+?????
+
+## fileStation.dirSize
+
+?????
+
+## fileStation.download
+
+?????
+
+## fileStation.extract
+
+?????
+
+## fileStation.favorite
+
+?????
+
+## fileStation.info
+
+?????
+
+## fileStation.list
 
 List a folder
 
@@ -55,7 +77,7 @@ syno.fileStation.list({
 });
 ```
 
-#### Results
+### Results
 
 ```json
 {
@@ -87,16 +109,131 @@ syno.fileStation.list({
 }
 ```
 
-### fileStation.MD5
+## fileStation.MD5
 
-### fileStation.rename
+?????
 
-### fileStation.search
+## fileStation.rename
 
-### fileStation.sharing
+?????
 
-### fileStation.thumb
+## fileStation.search
 
-### fileStation.upload
+?????
 
-### fileStation.virtualFolder
+## fileStation.share
+
+Create a shareable link for a file or a directory
+
+### Parameters
+
+| Parameter | Mandatory | Default value | Description |
+|-----------|-----------|---------------|-------------|
+| `path`    | Y         |               | File or directory to share. |
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.fileStation.share({
+  path: '/home/foo/bar.txt'
+}, function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+### Results
+
+```json
+{
+    "data": {
+        "links": [{
+            "error": 0,
+            "id": "hLjd88BO",
+            "path": "/home/foo/bar.txt",
+            "qrcode": "iVBORw0KGgoAA..."
+        }]
+    },
+    "success": true
+}
+```
+
+## fileStation.unshare
+
+Delete a shareable link for a file or a directory
+
+### Parameters
+
+| Parameter | Mandatory | Default value | Description |
+|-----------|-----------|---------------|-------------|
+| `id`      | Y         |               | ID of the file (as returned by Synology.fileStation.share). |
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.fileStation.share({
+  id: 'hLjd88BO'
+}, function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+### Results
+
+```json
+{
+    "success": true
+}
+```
+
+## fileStation.thumb
+
+?????
+
+## fileStation.upload
+
+Upload a file
+
+### Parameters
+
+| Parameter          | Mandatory | Default value | Description |
+|--------------------|-----------|---------------|-------------|
+| `file`             | Y         |               | File to upload (Stream). |
+| `overwrite`        |           | `false`       | Overwrite the file if it already exists. |
+| `create_parents`   |           | `true `       | Automatically create the parents directories if needed. |
+| `dest_folder_path` |           | `/home`       | Destination folder |
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.fileStation.upload({
+  file: fs.createReadStream(path.join(__dirname, 'bar.txt')),
+  dest_folder_path: '/home/foo'
+}, function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+### Results
+
+```json
+{
+    "success": true
+}
+```
+
+## fileStation.virtualFolder
