@@ -1,18 +1,31 @@
-### dsm.application
+## dsm.application
 
-### dsm.autoBlock
+?????
 
-### dsm.connection
+## dsm.autoBlock
 
-### dsm.encryptShare
+?????
 
-### dsm.findMe
+## dsm.connection
 
-### dsm.group
+?????
 
-### dsm.info
+## dsm.encryptShare
 
-Return informations about the NAS..
+?????
+
+## dsm.findMe
+
+?????
+
+## dsm.group
+
+?????
+
+## dsm.info
+`GET /webapi/dsm/info.cgi`
+
+Return informations about the NAS.
 
 ### Parameters
 
@@ -55,24 +68,90 @@ syno.dsm.info(function(err, data) {
 }
 ```
 
-### dsm.logViewer
+## dsm.logViewer
 
-### dsm.network
+?????
 
-### dsm.package
+## dsm.network
 
-### dsm.pushNotification
+?????
 
-### dsm.service
+## dsm.package
 
-### dsm.share
+?????
 
-### dsm.system
+## dsm.pushNotification
 
-### dsm.systemLoading
+?????
 
-### dsm.user
+## dsm.service
+`GET /webapi/dsm/service.cgi`
 
-### dsm.volume
+Return the service's list and their status.
 
-### dsm.iSCSI
+### Parameters
+
+| Parameter | Mandatory | Default value | Description |
+|-----------|:---------:|---------------|-------------|
+| `api`     | Y         |               | Method ID: `SYNO.DSM.Service` |
+| `version` | Y         |               | Version of the api to use. Possible values: `1`. |
+| `method`  | Y         |               | Method to use. Possibles values: `list` |
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.dsm.service(function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+#### Results
+
+```json
+{
+    "data": {
+        "offset": 0,
+        "services": [{
+            "enabled": true,
+            "name": "Samba"
+        }, {
+            "enabled": true,
+            "name": "AutoBlock"
+        }, {
+            "enabled": false,
+            "name": "WebDAV"
+        }],
+        "total": 3
+    },
+    "success": true
+}
+```
+
+## dsm.share
+
+?????
+
+## dsm.system
+
+?????
+
+## dsm.systemLoading
+
+?????
+
+## dsm.user
+
+?????
+
+## dsm.volume
+
+?????
+
+## dsm.iSCSI
+
+?????
