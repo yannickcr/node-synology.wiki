@@ -1,12 +1,21 @@
-(Sort of) Documentation for available APIs:
+## Node Synology
+
+Methods available through the Node Synology module:
 
 * [[api|api]]: Generic methods
-* [[audioStation|audioStation]]: Audio Station
-* [[downloadStation|downloadStation]]: Download Station
-* [[dsm|dsm]]: DiscStation Manager
-* [[dtv|dtv]]: Direct TV
 * [[fileStation|fileStation]]: File Station
-* [[folderSharing|folderSharing]]: File Station (Folder Sharing)
-* [[surveillanceStation|surveillanceStation]]: Surveillance Station
-* [[videoController|videoController]]: Video Station (Video Controller)
-* [[videoStation|videoStation]]: Video Station
+
+## Synology Web API
+
+Methods available through the Synology Web API (documented for reference purpose only):
+
+* [[api|synology-api]]: Generic methods
+* [[audioStation|synology-audioStation]]: Audio Station
+* [[downloadStation|synology-downloadStation]]: Download Station
+* [[dsm|synology-dsm]]: DiscStation Manager
+* [[dtv|synology-dtv]]: Direct TV
+* [[fileStation|synology-fileStation]]: File Station
+* [[folderSharing|synology-folderSharing]]: File Station (Folder Sharing)
+* [[surveillanceStation|synology-surveillanceStation]]: Surveillance Station
+* [[videoController|synology-videoController]]: Video Station (Video Controller)
+* [[videoStation|synology-videoStation]]: Video Station
