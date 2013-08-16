@@ -1,3 +1,8 @@
+* [list](fileStation#fileStationlist): List the folder's content.
+* [share](fileStation#fileStationshare): Generate a public link for a file/folder.
+* [unshare](fileStation#fileStationunshare): Delete the public link of a file/folder.
+* [upload](fileStation#fileStationupload): Upload a file on the NAS.
+
 ## fileStation.list
 
 List a folder
