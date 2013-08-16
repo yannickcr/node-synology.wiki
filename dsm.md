@@ -1,5 +1,50 @@
+* [connection](dsm#dsmconnection): Return the list of the current connections.
 * [info](dsm#dsminfo): Return informations about the NAS.
 * [service](dsm#dsmservice): Return the service's list and their status.
+
+## dsm.connection
+
+Return the list of the current connections.
+
+### Parameters
+
+None.
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.dsm.connection(function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+#### Results
+
+```json
+{
+    "data": {
+        "connections": [{
+            "activity": "Storage1",
+            "address": "HTPC(192.168.0.26)",
+            "timestamp": 1376596086,
+            "type": "samba",
+            "user": "xbmc"
+        }, {
+            "activity": "DiskStation Manager",
+            "address": "192.168.0.10",
+            "timestamp": 1376698031,
+            "type": "dsm",
+            "user": "john"
+        }]
+    },
+    "success": true
+}
+```
 
 ## dsm.info
 
