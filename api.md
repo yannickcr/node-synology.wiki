@@ -43,7 +43,7 @@ syno.api.auth({
 
 ## api.info
 
-Provides available API info.
+Return informations about the available APIs.
 
 ### Parameters
 
