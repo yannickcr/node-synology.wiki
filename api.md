@@ -1,5 +1,5 @@
-* [auth](#apiauth): Authentication method.
-* [info](#apiinfo): Provides available API info.
+* [auth](api#apiauth): Authentication method.
+* [info](api#apiinfo): Provides available API info.
 
 ## api.auth
 
