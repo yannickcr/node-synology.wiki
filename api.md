@@ -1,9 +1,9 @@
-* [auth](api#apiauth): Authentication method.
-* [info](api#apiinfo): Provides available API info.
+* [auth](api#apiauth): Authenticate the user and get a token for the current session.
+* [info](api#apiinfo): Return informations about the available APIs.
 
 ## api.auth
 
-Authentication method.
+Authenticate the user and get a token for the current session.
 
 This method is automatically called internally to get a sid for all api requests.
 
