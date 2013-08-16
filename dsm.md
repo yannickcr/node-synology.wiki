@@ -1,4 +1,5 @@
 * [info](dsm#dsminfo): Return informations about the NAS.
+* [service](dsm#dsmservice): Return the service's list and their status.
 
 ## dsm.info
 
@@ -36,6 +37,49 @@ syno.dsm.info(function(err, data) {
         "uptime": 3299114,
         "version": "3750",
         "version_string": "DSM 4.3-3750"
+    },
+    "success": true
+}
+```
+
+## dsm.service
+
+Return the service's list and their status.
+
+### Parameters
+
+None.
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.dsm.service(function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+#### Results
+
+```json
+{
+    "data": {
+        "offset": 0,
+        "services": [{
+            "enabled": true,
+            "name": "Samba"
+        }, {
+            "enabled": true,
+            "name": "AutoBlock"
+        }, {
+            "enabled": false,
+            "name": "WebDAV"
+        }],
+        "total": 3
     },
     "success": true
 }
