@@ -1,47 +1,3 @@
-## fileStation.backgroundTask
-
-?????
-
-## fileStation.checkPermission
-
-?????
-
-## fileStation.compress
-
-?????
-
-## fileStation.copyMove
-
-?????
-
-## fileStation.createFolder
-
-?????
-
-## fileStation.delete
-
-?????
-
-## fileStation.dirSize
-
-?????
-
-## fileStation.download
-
-?????
-
-## fileStation.extract
-
-?????
-
-## fileStation.favorite
-
-?????
-
-## fileStation.info
-
-?????
-
 ## fileStation.list
 
 List a folder
@@ -108,18 +64,6 @@ syno.fileStation.list({
     "success": true
 }
 ```
-
-## fileStation.MD5
-
-?????
-
-## fileStation.rename
-
-?????
-
-## fileStation.search
-
-?????
 
 ## fileStation.share
 
@@ -195,10 +139,6 @@ syno.fileStation.share({
 }
 ```
 
-## fileStation.thumb
-
-?????
-
 ## fileStation.upload
 
 Upload a file
@@ -235,5 +175,3 @@ syno.fileStation.upload({
     "success": true
 }
 ```
-
-## fileStation.virtualFolder
