@@ -77,7 +77,7 @@ var syno = new Synology();
 syno.query({
   path: '/webapi/FileStation/file_share.cgi',
   params: {
-    api: 'SYNO.FileStation.List,
+    api: 'SYNO.FileStation.List',
     version: 1,
     method: 'list',
     folder_path: '/web',
