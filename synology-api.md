@@ -77,10 +77,13 @@ var Synology = require('synology');
 var syno = new Synology();
 
 syno.query({
-  api: 'SYNO.API.Info',
-  version: 1,
-  method: 'query',
-  query: 'SYNO.API.Info,SYNO.API.Auth'
+  path: '/webapi/query.cgi',
+  params: {
+    api: 'SYNO.API.Info',
+    version: 1,
+    method: 'query',
+    query: 'SYNO.API.Info,SYNO.API.Auth'
+  }
 }, function(err, data) {
   if (err) throw err;
   console.log(data);
