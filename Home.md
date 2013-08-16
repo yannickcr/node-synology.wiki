@@ -3,6 +3,7 @@
 Methods available through the Node Synology module:
 
 * [[api|api]]: Generic methods
+* [[dsm|dsm]]: DiscStation Manager
 * [[fileStation|fileStation]]: File Station
 
 ## Synology Web API
