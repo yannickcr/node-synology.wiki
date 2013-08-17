@@ -1,5 +1,6 @@
 * [connection](dsm#dsmconnection): Return the list of the current connections.
 * [info](dsm#dsminfo): Return informations about the NAS.
+* [logViewer](dsm#dsmlogviewer): Return system logs.
 * [service](dsm#dsmservice): Return the service's list and their status.
 
 ## dsm.connection
@@ -84,6 +85,75 @@ syno.dsm.info(function(err, data) {
         "version_string": "DSM 4.3-3750"
     },
     "success": true
+}
+```
+
+## dsm.logViewer
+
+Return system logs.
+
+### Parameters
+
+| Parameter    | Mandatory | Default value | Description |
+|--------------|:---------:|---------------|-------------|
+| `start`      |           | `0`           | Offset where to start the listing. |
+| `limit`      |           | 1000          | Maximum number of logs to return. |
+| `sort`       |           | `time`        | Field used to order the files. Possible values: `time`, `level`, `logtype`, `who` and `descr` |
+| `dir`        |           | `DESC`        | Set to ASC for an ascending order or to DESC for a descending one. |
+| `logtype`    |           | `syslog`      | Type of logs to return. Possible values: `syslog`, `connlog`, `ftpxfer`, `dsmfmxfer`, `webdavxfer`, `smbxfer`, `tftpxfer`, `bkplog` and `netbkplog`. You can concatenate multiple logtype with a `,`. |
+| `datefrom`   |           | `0`           | Start of the date range (Unix timestamp). |
+| `dateto`     |           | `0`           | End of the date range (Unix timestamp). |
+| `keyword`    |           |               | Keyword filter |
+| `loglevel`   |           | `1,2,3`       | Level filter. Possibles values: `1` (info), `2` (warning), `3` (error). You can concatenate multiple loglevel with a `,`. |
+| `action`     |           |               | Actions to perform on the logs. Possible values: `download`. |
+| `exporttype` |           |               | Type of export. Possible values: `html` and `csv`. |
+| `title`      |           | `general`     | Title of the exported file. |
+| `filename`   |           | `general`     | Filename of the exported file. |
+
+### Example
+
+```javascript
+var Synology = require('synology');
+
+var syno = new Synology();
+
+syno.dsm.logViewer(function(err, data) {
+  if (err) throw err;
+  console.log(data);
+});
+```
+
+#### Results
+
+```json
+{
+    "errorCount": 18,
+    "infoCount": 759,
+    "isSupportFileTransferLog": true,
+    "items": [{
+        "descr": "User [john] logged in from [192.168.1.64]",
+        "level": "info",
+        "logtype": "System",
+        "orginalLogType": "syslog",
+        "time": "2012/12/13 22:49:19",
+        "who": "john"
+    }, {
+        "descr": "Apple file service was started.",
+        "level": "info",
+        "logtype": "System",
+        "orginalLogType": "syslog",
+        "time": "2012/12/12 23:45:24",
+        "who": "SYSTEM"
+    }, {
+        "descr": "Host [122.125.157.90] has been blocked at [Mon Dec 10 09:46:16 2012].",
+        "level": "warn",
+        "logtype": "System",
+        "orginalLogType": "syslog",
+        "time": "2012/12/10 09:46:16",
+        "who": "SYSTEM"
+    }],
+    "total": 1287,
+    "warnCount": 511
 }
 ```
 
