@@ -26,7 +26,7 @@ var Synology = require('synology');
 
 var syno = new Synology();
 
-syno.dsm.query(
+syno.query(
   path: '/webapi/dsm/connection.cgi',
   params: {
     api: 'SYNO.DSM.Connection',
