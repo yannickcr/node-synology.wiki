@@ -97,7 +97,7 @@ Return system logs.
 | Parameter    | Mandatory | Default value | Description |
 |--------------|:---------:|---------------|-------------|
 | `start`      |           | `0`           | Offset where to start the listing. |
-| `limit`      |           | 1000          | Maximum number of logs to return. |
+| `limit`      |           | `1000`          | Maximum number of logs to return. |
 | `sort`       |           | `time`        | Field used to order the files. Possible values: `time`, `level`, `logtype`, `who` and `descr` |
 | `dir`        |           | `DESC`        | Set to ASC for an ascending order or to DESC for a descending one. |
 | `logtype`    |           | `syslog`      | Type of logs to return. Possible values: `syslog`, `connlog`, `ftpxfer`, `dsmfmxfer`, `webdavxfer`, `smbxfer`, `tftpxfer`, `bkplog` and `netbkplog`. You can concatenate multiple logtype with a `,`. |
