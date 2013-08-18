@@ -3,7 +3,7 @@
 Methods available through the Node Synology module:
 
 * [[api|api]]: Generic methods
-* [[dsm|dsm]]: DiscStation Manager
+* [[dsm|dsm]]: DiskStation Manager
 * [[fileStation|fileStation]]: File Station
 
 ## Synology Web API
@@ -13,7 +13,7 @@ Methods available through the Synology Web API (documented for reference purpose
 * [[api|synology-api]]: Generic methods
 * [[audioStation|synology-audioStation]]: Audio Station
 * [[downloadStation|synology-downloadStation]]: Download Station
-* [[dsm|synology-dsm]]: DiscStation Manager
+* [[dsm|synology-dsm]]: DiskStation Manager
 * [[dtv|synology-dtv]]: Direct TV
 * [[fileStation|synology-fileStation]]: File Station
 * [[folderSharing|synology-folderSharing]]: File Station (Folder Sharing)
