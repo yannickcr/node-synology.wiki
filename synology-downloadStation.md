@@ -5,20 +5,20 @@ Return/Update Download Station info and settings.
 
 ### Parameters
 
-| Parameter             | Mandatory | Default value | Description |
-|-----------------------|:---------:|---------------|-------------|
-| `api`                 | Y         |               | Method ID: `SYNO.DownloadStation.Info` |
-| `version`             | Y         |               | Version of the api to use. Possible values: `1`. |
-| `method`              | Y         |               | Method to use. Possibles values: `getinfo`, `getconfig` and `setserverconfig` |
-| bt_max_download       |           |               | For method `setserverconfig` only. Max BT download speed in KB/s (`0` means unlimited) |
-| bt_max_upload         |           |               | For method `setserverconfig` only. Max BT upload speed in KB/s (`0` means unlimited) |
-| emule_max_download    |           |               | For method `setserverconfig` only. Max Emule download speed in KB/s (`0` means unlimited) |
-| emule_max_upload      |           |               | For method `setserverconfig` only. Max Emule upload speed in KB/s (`0` means unlimited) |
-| nzb_max_download      |           |               | For method `setserverconfig` only. Max NZB download speed in KB/s (`0` means unlimited) |
-| http_max_download     |           |               | For method `setserverconfig` only. Max HTTP download speed in KB/s (`0` means unlimited) |
-| ftp_max_download      |           |               | For method `setserverconfig` only. Max FTP download speed in KB/s (`0` means unlimited) |
-| emule_enabled         |           |               | For method `setserverconfig` only. If eMule service is enabled
-| unzip_service_enabled |           |               | For method `setserverconfig` only. If Auto unzip service is enabled for users except admin or administrators group
+| Parameter               | Mandatory | Default value | Description |
+|-------------------------|:---------:|---------------|-------------|
+| `api`                   | Y         |               | Method ID: `SYNO.DownloadStation.Info` |
+| `version`               | Y         |               | Version of the api to use. Possible values: `1`. |
+| `method`                | Y         |               | Method to use. Possibles values: `getinfo`, `getconfig` and `setserverconfig` |
+| `bt_max_download`       |           |               | For method `setserverconfig` only. Max BT download speed in KB/s (`0` means unlimited) |
+| `bt_max_upload`         |           |               | For method `setserverconfig` only. Max BT upload speed in KB/s (`0` means unlimited) |
+| `emule_max_download`    |           |               | For method `setserverconfig` only. Max Emule download speed in KB/s (`0` means unlimited) |
+| `emule_max_upload`      |           |               | For method `setserverconfig` only. Max Emule upload speed in KB/s (`0` means unlimited) |
+| `nzb_max_download`      |           |               | For method `setserverconfig` only. Max NZB download speed in KB/s (`0` means unlimited) |
+| `http_max_download`     |           |               | For method `setserverconfig` only. Max HTTP download speed in KB/s (`0` means unlimited) |
+| `ftp_max_download`      |           |               | For method `setserverconfig` only. Max FTP download speed in KB/s (`0` means unlimited) |
+| `emule_enabled`         |           |               | For method `setserverconfig` only. If eMule service is enabled
+| `unzip_service_enabled` |           |               | For method `setserverconfig` only. If Auto unzip service is enabled for users except admin or administrators group
 
 ### Example
 
