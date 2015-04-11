@@ -1,4 +1,4 @@
-### videoStataion.Poster
+### videoStation.Poster
 ### videoStation.audioTrack
 
 ### videoStation.collection
